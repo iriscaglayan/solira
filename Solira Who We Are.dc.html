@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,600;1,9..144,900&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700&amp;family=Yellowtail&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;padding:0;background:#EDE6DD;}
+*{box-sizing:border-box;}
+a{color:#C4123F;text-decoration:none;}
+a:hover{color:#F5487F;}
+@keyframes sol-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes sol-flash{0%{opacity:0}6%{opacity:.92}30%{opacity:0}100%{opacity:0}}
+@keyframes sol-disco{from{background-position:0 0}to{background-position:66px 0}}
+@media(max-width:700px){.sol-hide-sm{display:none !important;}}
+</style>
+</helmet>
+<div style="background:#EDE6DD;color:#3A1020;font-family:'DM Sans',system-ui,sans-serif;overflow-x:hidden;">
+
+  <div style="position:fixed;inset:0;z-index:99;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%220.85%22 numOctaves=%224%22 stitchTiles=%22stitch%22/><feColorMatrix type=%22saturate%22 values=%220%22/></filter><rect width=%22160%22 height=%22160%22 filter=%22url(%23n)%22 opacity=%220.32%22/></svg>');"></div>
+
+  <div style="background:#C4123F;color:#F7F2EB;overflow:hidden;white-space:nowrap;border-bottom:2px solid #3A1020;">
+    <div style="display:inline-block;padding:9px 0;animation:sol-marquee 28s linear infinite;font:700 12px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;">
+      <span style="padding:0 14px;">SOLIRA</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">WHO WE ARE</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">A LIFESTYLE CLUB FOR WOMEN</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">VANCOUVER</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">DREAMING GLOBAL</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">SOLIRA</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">WHO WE ARE</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">A LIFESTYLE CLUB FOR WOMEN</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">VANCOUVER</span><span style="color:#F3C24C;">★</span><span style="padding:0 14px;">DREAMING GLOBAL</span><span style="color:#F3C24C;">★</span>
+    </div>
+  </div>
+
+  <nav style="display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 32px;max-width:900px;margin:0 auto;">
+    <a href="Solira Landing v2.dc.html" style="font:900 italic 42px 'Fraunces',Georgia,serif;letter-spacing:-.03em;line-height:1;color:#3A1020;">Solira<sup style="font:700 14px 'DM Sans',sans-serif;font-style:normal;color:#C4123F;vertical-align:super;">®</sup></a>
+    <div style="display:flex;gap:26px;align-items:center;">
+      <a class="sol-hide-sm" href="Solira Landing v2.dc.html" style="color:#3A1020;font:500 14px 'DM Sans',sans-serif;" style-hover="color:#C4123F">home</a>
+      <a class="sol-hide-sm" href="Solira Landing v2.dc.html#calendar" style="color:#3A1020;font:500 14px 'DM Sans',sans-serif;" style-hover="color:#C4123F">the calendar</a>
+      <a href="Solira Landing v2.dc.html#getin" style="background:#3A1020;color:#F7F2EB;padding:11px 20px;border-radius:100px;font:700 13px 'DM Sans',sans-serif;" style-hover="background:#C4123F;color:#F7F2EB">apply →</a>
+    </div>
+  </nav>
+
+  <header style="position:relative;min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden;background:#3A1020;">
+    <img src="assets/ph-group-steps-bw.jpeg" alt="everyone sitting on the steps at the end of the night" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:sepia(.26) contrast(1.06);" />
+    <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(32,9,15,.9) 0%,rgba(32,9,15,.55) 42%,rgba(32,9,15,.18) 100%);"></div>
+    <div style="position:relative;max-width:1000px;margin:0 auto;width:100%;padding:70px 32px 46px;text-align:center;">
+      <span style="display:inline-block;background:#F3C24C;color:#7A3A12;font:700 12px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px;border-radius:100px;margin-bottom:22px;transform:rotate(-1.5deg);">who we are</span>
+      <h1 style="font:900 clamp(38px,6.4vw,80px)/0.98 'Fraunces',Georgia,serif;letter-spacing:-.025em;margin:0 auto;max-width:17ch;color:#EDE6DD;text-wrap:pretty;">we can do almost anything. so why is making friends still <em style="font-style:italic;color:#C4123F;">so hard?</em></h1>
+      <p style="margin:18px auto 0;max-width:56ch;font:400 italic clamp(16px,1.8vw,19px)/1.5 'Fraunces',Georgia,serif;color:rgba(237,230,221,.9);">by Iris — I do cancer research at UBC. The most depressing thing I learned isn't about cancer. It's that loneliness is as bad for you as smoking. So I started a club.</p>
+      <div style="margin-top:16px;font:700 9.5px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(237,230,221,.75);">Vol. 01 / the manifesto / Vancouver, BC</div>
+    </div>
+  </header>
+
+  <section style="max-width:900px;margin:0 auto;padding:34px 32px;text-align:center;">
+    <p style="font:400 18px/1.68 'DM Sans',sans-serif;color:#3F1622;max-width:60ch;margin:0 auto 18px;text-wrap:pretty;">We live in a world where everything is one click away. We can work from anywhere, build careers, reinvent ourselves, and see a thousand different versions of the life we could be living.</p>
+    <p style="font:400 18px/1.68 'DM Sans',sans-serif;color:#3F1622;max-width:60ch;margin:0 auto 18px;">And somehow, we're getting lonelier.</p>
+    <p style="font:400 18px/1.68 'DM Sans',sans-serif;color:#3F1622;max-width:60ch;margin:0 auto 18px;text-wrap:pretty;">Especially in your twenties, building a social life can feel like another job. A workout class here. A networking event there. A new hobby. An Instagram follow. Trying to break into a friend group in a city that can feel impossible to break into.</p>
+    <div style="margin:34px 0 10px;display:flex;align-items:center;gap:16px;"><span style="flex:1;height:1px;background:rgba(58,16,32,.25);"></span><span style="font-family:'Yellowtail',cursive;color:#C4123F;font-size:clamp(26px,4.4vw,46px);line-height:1.15;transform:rotate(-2deg);text-align:center;">it shouldn't be this hard. so we're doing something about it.</span><span style="flex:1;height:1px;background:rgba(58,16,32,.25);"></span></div>
+    <div style="height:1px;background:rgba(58,16,32,.28);margin:22px 0 0;"></div>
+  </section>
+
+  <section style="max-width:900px;margin:34px auto;padding:0 32px;">
+    <h2 style="font:900 italic clamp(24px,3.6vw,44px)/1.06 'Fraunces',Georgia,serif;letter-spacing:-.025em;color:#3A1020;margin:0 0 20px;max-width:30ch;text-wrap:pretty;">Solira is a science-backed lifestyle club for women in their twenties.</h2>
+    <div style="background:#F7F2EB;border:1.5px solid #3A1020;padding:26px 28px 24px;">
+      <div style="display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between;border-bottom:1px solid rgba(58,16,32,.3);padding-bottom:8px;">
+        <span style="font:900 clamp(30px,5.6vw,54px)/0.88 'Fraunces',Georgia,serif;letter-spacing:-.035em;color:#3A1020;">GIRL SCIENCE</span>
+        <span style="font:700 12px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(58,16,32,.6);">the research desk · n° 01</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:18px;border-top:1px solid rgba(58,16,32,.24);">
+        <div style="padding:16px 18px 16px 0;border-right:1px solid rgba(58,16,32,.18);">
+          <div style="display:flex;align-items:baseline;gap:8px;"><span style="font:900 26px/1 'Fraunces',Georgia,serif;color:#C4123F;">01</span><span style="font:900 clamp(17px,2vw,23px)/1.08 'Fraunces',Georgia,serif;letter-spacing:-.015em;text-transform:uppercase;color:#3A1020;">show up again</span></div>
+          <p style="margin:8px 0 0;font:400 13.5px/1.55 'DM Sans',sans-serif;color:#3F1622;text-wrap:pretty;">constant exposure is the whole trick — seeing the same faces on repeat is what turns strangers into your people.</p>
+          <a href="https://doi.org/10.1037/h0025848" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font:700 8px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C4123F;border-bottom:1px solid #C4123F;">Zajonc, 1968 · J. Pers. Soc. Psychol. ↗</a>
+        </div>
+        <div style="padding:16px 18px;border-right:1px solid rgba(58,16,32,.18);">
+          <div style="display:flex;align-items:baseline;gap:8px;"><span style="font:900 26px/1 'Fraunces',Georgia,serif;color:#C4123F;">02</span><span style="font:900 clamp(17px,2vw,23px)/1.08 'Fraunces',Georgia,serif;letter-spacing:-.015em;text-transform:uppercase;color:#3A1020;">leave room for chaos</span></div>
+          <p style="margin:8px 0 0;font:400 13.5px/1.55 'DM Sans',sans-serif;color:#3F1622;text-wrap:pretty;">spontaneity is what makes a friendship feel like one. the plans nobody scheduled are the ones people remember.</p>
+          <a href="https://doi.org/10.1111/j.1467-9280.2008.02106.x" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font:700 8px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C4123F;border-bottom:1px solid #C4123F;">Back et al., 2008 · Psychological Science ↗</a>
+        </div>
+        <div style="padding:16px 0 16px 18px;">
+          <div style="display:flex;align-items:baseline;gap:8px;"><span style="font:900 26px/1 'Fraunces',Georgia,serif;color:#C4123F;">03</span><span style="font:900 clamp(17px,2vw,23px)/1.08 'Fraunces',Georgia,serif;letter-spacing:-.015em;text-transform:uppercase;color:#3A1020;">eighty years of proof</span></div>
+          <p style="margin:8px 0 0;font:400 13.5px/1.55 'DM Sans',sans-serif;color:#3F1622;text-wrap:pretty;">Harvard followed people for 80+ years: close relationships — more than money, fame, or genes — keep us healthier and happier.</p>
+          <a href="https://doi.org/10.1037/a0019087" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font:700 8px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C4123F;border-bottom:1px solid #C4123F;">Waldinger &amp; Schulz, 2010 · Psychology and Aging ↗</a>
+          <a href="https://doi.org/10.1371/journal.pmed.1000316" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;font:700 8px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C4123F;border-bottom:1px solid #C4123F;">Holt-Lunstad et al., 2010 · PLoS Medicine ↗</a>
+        </div>
+      </div>
+
+      <div style="margin-top:18px;border-top:1px solid rgba(58,16,32,.24);padding-top:16px;">
+        <div style="font:700 13px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C4123F;">from the founder's desk</div>
+        <p style="margin:10px 0 0;font:400 italic clamp(16px,1.9vw,21px)/1.35 'Fraunces',Georgia,serif;color:#3A1020;max-width:60ch;text-wrap:pretty;">“I'm a bioinformatics master's student at UBC working in cancer research — and the more I've learned about health, the more I've realized how much connection matters.”</p>
+        <div style="margin-top:10px;display:flex;align-items:center;gap:10px;"><span style="width:34px;height:1px;background:#C4123F;"></span><span style="font:700 8.5px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(58,16,32,.65);">the founder · vancouver, bc</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:900px;margin:0 auto;padding:34px 32px;text-align:center;">
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;"><span style="flex:1;height:2px;background:rgba(58,16,32,.16);"></span><span style="font:700 12px 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C4123F;">I know, because my friendships changed mine</span><span style="flex:1;height:2px;background:rgba(58,16,32,.16);"></span></div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px 40px;align-items:start;text-align:left;">
+      <div>
+        <p style="font:400 17px/1.66 'DM Sans',sans-serif;color:#3F1622;margin:0 0 16px;text-wrap:pretty;">I've lived in Vancouver for five years, and my female friendships have carried me through heartbreak, grief, uncertainty, moving, growing up, starting over — and all the beautiful moments in between. They've been my people when life was hard, and the first people I wanted to call when life was good.</p>
+        <p style="font:400 17px/1.66 'DM Sans',sans-serif;color:#3F1622;margin:0 0 10px;text-wrap:pretty;">And I kept thinking:</p>
+        <div style="font-family:'Yellowtail',cursive;color:#C4123F;font-size:clamp(26px,4vw,42px);line-height:1.15;margin:0 0 20px;transform:rotate(-2deg);transform-origin:left;">why do we leave something this important to chance?</div>
+        <div style="height:1px;background:rgba(58,16,32,.28);margin:0 0 4px;"></div>
+      </div>
+      <div>
+        <div style="margin:6px 0 0;transform:rotate(-3deg);">
+          <div style="position:relative;height:0;padding-bottom:calc(150px + 48% + 30px);min-height:370px;">
+            <div style="position:absolute;left:0%;top:10px;width:clamp(96px,38%,158px);z-index:1;background:#F7F2EB;padding:6px 6px 18px;border:1px solid rgba(58,16,32,.2);box-shadow:5px 7px 16px rgba(58,16,32,.3);transform:rotate(-8deg);">
+              <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#241A1E;">
+                <img src="{{ a0 }}" alt="a night with the girls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ oa0 }};" />
+                <img src="{{ b0 }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ ob0 }};" />
+              </div>
+            </div>
+            <div style="position:absolute;left:27%;top:0px;width:clamp(88px,34%,140px);z-index:2;background:#F7F2EB;padding:6px 6px 18px;border:1px solid rgba(58,16,32,.2);box-shadow:5px 7px 16px rgba(58,16,32,.3);transform:rotate(6deg);">
+              <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#241A1E;">
+                <img src="{{ a1 }}" alt="a night with the girls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ oa1 }};" />
+                <img src="{{ b1 }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ ob1 }};" />
+              </div>
+            </div>
+            <div style="position:absolute;left:53%;top:16px;width:clamp(100px,40%,166px);z-index:3;background:#F7F2EB;padding:6px 6px 18px;border:1px solid rgba(58,16,32,.2);box-shadow:5px 7px 16px rgba(58,16,32,.3);transform:rotate(-3deg);">
+              <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#241A1E;">
+                <img src="{{ a2 }}" alt="a night with the girls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ oa2 }};" />
+                <img src="{{ b2 }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ ob2 }};" />
+              </div>
+            </div>
+            <div style="position:absolute;left:6%;top:132px;width:clamp(92px,36%,150px);z-index:4;background:#F7F2EB;padding:6px 6px 18px;border:1px solid rgba(58,16,32,.2);box-shadow:5px 7px 16px rgba(58,16,32,.3);transform:rotate(5deg);">
+              <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#241A1E;">
+                <img src="{{ a3 }}" alt="a night with the girls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ oa3 }};" />
+                <img src="{{ b3 }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ ob3 }};" />
+              </div>
+            </div>
+            <div style="position:absolute;left:33%;top:156px;width:clamp(104px,42%,172px);z-index:5;background:#F7F2EB;padding:6px 6px 18px;border:1px solid rgba(58,16,32,.2);box-shadow:5px 7px 16px rgba(58,16,32,.3);transform:rotate(-7deg);">
+              <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#241A1E;">
+                <img src="{{ a4 }}" alt="a night with the girls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ oa4 }};" />
+                <img src="{{ b4 }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ ob4 }};" />
+              </div>
+            </div>
+            <div style="position:absolute;left:62%;top:142px;width:clamp(88px,34%,144px);z-index:6;background:#F7F2EB;padding:6px 6px 18px;border:1px solid rgba(58,16,32,.2);box-shadow:5px 7px 16px rgba(58,16,32,.3);transform:rotate(3deg);">
+              <div style="position:relative;aspect-ratio:4/5;overflow:hidden;background:#241A1E;">
+                <img src="{{ a5 }}" alt="a night with the girls" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ oa5 }};" />
+                <img src="{{ b5 }}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.14) saturate(1.06) contrast(1.05);transition:opacity 1.2s ease;opacity:{{ ob5 }};" />
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:10px;font-family:'Yellowtail',cursive;color:#C4123F;font-size:20px;transform:rotate(-2deg);">my people, five years in</div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <section style="max-width:900px;margin:0 auto;padding:34px 32px 8px;text-align:center;">
+    <div style="font:900 clamp(24px,4vw,40px)/1.15 'Fraunces',Georgia,serif;letter-spacing:-.02em;">a table to come back to.<br>people to call.<br>a little piece of home.</div>
+    <div style="margin:24px 0 0;"><span style="display:inline-block;font-family:'Yellowtail',cursive;color:#C4123F;font-size:clamp(30px,5.4vw,58px);line-height:1.1;transform:rotate(-2deg);transform-origin:center;text-shadow:2px 2px 0 rgba(245,72,127,.25);">let's dance with life. together.</span></div>
+  </section>
+
+  <section style="text-align:center;padding:44px 32px 60px;">
+    <a href="Solira Landing v2.dc.html#getin" style="display:inline-block;background:#C4123F;color:#F7F2EB;padding:16px 34px;border-radius:100px;font:700 16px 'DM Sans',sans-serif;border:2px solid #3A1020;box-shadow:5px 5px 0 #F3C24C;" style-hover="background:#F5487F;color:#F7F2EB">apply to Solira →</a>
+  </section>
+
+  <footer style="border-top:2px solid #3A1020;padding:20px 32px;max-width:900px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font:700 11px 'DM Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#9A6070;">
+    <div style="font:900 italic 26px 'Fraunces',Georgia,serif;letter-spacing:-.02em;text-transform:none;color:#3A1020;">Solira<sup style="font:700 10px 'DM Sans',sans-serif;font-style:normal;color:#C4123F;vertical-align:super;">®</sup> <span style="font:700 11px 'DM Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#9A6070;">© 2026</span></div>
+    <div>made with <span style="color:#C4123F;">♥</span> in vancouver</div>
+    <div>@solira ↗</div>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  pics = ["roll-01.jpg","roll-06.png","roll-02.jpg","roll-07.png","roll-08.png","roll-03.jpg","roll-09.png","roll-04.jpg","roll-10.png","roll-11.png","roll-05.jpg","roll-12.png"];
+
+  state = {
+    a: [0, 1, 2, 3, 4, 5],
+    b: [6, 7, 8, 9, 10, 11],
+    showB: [false, false, false, false, false, false],
+    q: 6,
+    turn: 0
+  };
+
+  componentDidMount() {
+    this.t = setInterval(() => this.setState(s => {
+      const slot = s.turn % 6;
+      const a = s.a.slice(), b = s.b.slice(), showB = s.showB.slice();
+      // load the next photo into whichever layer is currently invisible, then fade to it
+      if (showB[slot]) a[slot] = s.q % 12; else b[slot] = s.q % 12;
+      showB[slot] = !showB[slot];
+      return { a, b, showB, q: (s.q + 1) % 12, turn: s.turn + 1 };
+    }), 2600);
+  }
+  componentWillUnmount() { clearInterval(this.t); }
+
+  renderVals() {
+    const out = {};
+    for (let i = 0; i < 6; i++) {
+      out["a" + i] = "assets/" + this.pics[this.state.a[i]];
+      out["b" + i] = "assets/" + this.pics[this.state.b[i]];
+      out["oa" + i] = this.state.showB[i] ? 0 : 1;
+      out["ob" + i] = this.state.showB[i] ? 1 : 0;
+    }
+    return out;
+  }
+}
+</script>
+</body>
+</html>
